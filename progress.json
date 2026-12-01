@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:35:49.348Z",
+  "updatedAt": "2026-12-01T12:35:41.238Z",
   "currentSeason": "Season 4",
   "classes": [
     "Sentinel",
@@ -45,6 +45,44 @@
           "Archivist",
           "Cipher",
           "Scout",
+          "Sentinel"
+        ],
+        "availableClasses": [],
+        "needsReregistration": false,
+        "invalidRegistrations": {}
+      }
+    },
+    {
+      "handle": "Ellupelluellu",
+      "seasons": {
+        "Season 1": {
+          "class": "Scout",
+          "points": 9,
+          "badges": []
+        },
+        "Season 2": {
+          "class": "Cipher",
+          "points": 9,
+          "badges": []
+        },
+        "Season 3": {
+          "class": "Archivist",
+          "points": 9,
+          "badges": []
+        },
+        "Season 4": {
+          "class": "Sentinel",
+          "points": 3,
+          "badges": []
+        }
+      },
+      "totalPoints": 30,
+      "lastUpdate": "2026-11-30T16:57:30.877Z",
+      "eligibility": {
+        "usedClasses": [
+          "Scout",
+          "Cipher",
+          "Archivist",
           "Sentinel"
         ],
         "availableClasses": [],
@@ -160,39 +198,6 @@
           "Cipher",
           "Scout",
           "Archivist"
-        ],
-        "availableClasses": [],
-        "needsReregistration": false,
-        "invalidRegistrations": {}
-      }
-    },
-    {
-      "handle": "Ellupelluellu",
-      "seasons": {
-        "Season 1": {
-          "class": "Scout",
-          "points": 9,
-          "badges": []
-        },
-        "Season 2": {
-          "class": "Cipher",
-          "points": 9,
-          "badges": []
-        },
-        "Season 3": {
-          "class": "Archivist",
-          "points": 9,
-          "badges": []
-        }
-      },
-      "totalPoints": 27,
-      "lastUpdate": "2026-11-03T15:03:11.203Z",
-      "eligibility": {
-        "usedClasses": [
-          "Scout",
-          "Cipher",
-          "Archivist",
-          "Sentinel"
         ],
         "availableClasses": [],
         "needsReregistration": false,

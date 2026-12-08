@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:35:38.236Z",
+  "updatedAt": "2026-12-08T06:35:38.839Z",
   "currentSeason": "Season 4",
   "classes": [
     "Sentinel",
@@ -186,12 +186,12 @@
         },
         "Season 4": {
           "class": "Archivist",
-          "points": 3,
+          "points": 4,
           "badges": []
         }
       },
-      "totalPoints": 29,
-      "lastUpdate": "2026-11-04T04:54:15.220Z",
+      "totalPoints": 30,
+      "lastUpdate": "2026-12-08T05:12:23.395Z",
       "eligibility": {
         "usedClasses": [
           "Sentinel",

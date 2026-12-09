@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:35:36.355Z",
+  "updatedAt": "2026-12-09T12:35:39.973Z",
   "currentSeason": "Season 4",
   "classes": [
     "Sentinel",
@@ -40,6 +40,44 @@
       },
       "totalPoints": 33,
       "lastUpdate": "2026-12-03T09:57:23.129Z",
+      "eligibility": {
+        "usedClasses": [
+          "Sentinel",
+          "Cipher",
+          "Scout",
+          "Archivist"
+        ],
+        "availableClasses": [],
+        "needsReregistration": false,
+        "invalidRegistrations": {}
+      }
+    },
+    {
+      "handle": "SharpGoblin",
+      "seasons": {
+        "Season 1": {
+          "class": "Sentinel",
+          "points": 9,
+          "badges": []
+        },
+        "Season 2": {
+          "class": "Cipher",
+          "points": 9,
+          "badges": []
+        },
+        "Season 3": {
+          "class": "Scout",
+          "points": 8,
+          "badges": []
+        },
+        "Season 4": {
+          "class": "Archivist",
+          "points": 5,
+          "badges": []
+        }
+      },
+      "totalPoints": 31,
+      "lastUpdate": "2026-12-08T05:12:23.395Z",
       "eligibility": {
         "usedClasses": [
           "Sentinel",
@@ -167,44 +205,6 @@
       }
     },
     {
-      "handle": "SharpGoblin",
-      "seasons": {
-        "Season 1": {
-          "class": "Sentinel",
-          "points": 9,
-          "badges": []
-        },
-        "Season 2": {
-          "class": "Cipher",
-          "points": 9,
-          "badges": []
-        },
-        "Season 3": {
-          "class": "Scout",
-          "points": 8,
-          "badges": []
-        },
-        "Season 4": {
-          "class": "Archivist",
-          "points": 4,
-          "badges": []
-        }
-      },
-      "totalPoints": 30,
-      "lastUpdate": "2026-12-08T05:12:23.395Z",
-      "eligibility": {
-        "usedClasses": [
-          "Sentinel",
-          "Cipher",
-          "Scout",
-          "Archivist"
-        ],
-        "availableClasses": [],
-        "needsReregistration": false,
-        "invalidRegistrations": {}
-      }
-    },
-    {
       "handle": "ORANGE-EXPRESS",
       "seasons": {
         "Season 1": {
@@ -224,11 +224,11 @@
         },
         "Season 4": {
           "class": "Sentinel",
-          "points": 3,
+          "points": 4,
           "badges": []
         }
       },
-      "totalPoints": 22,
+      "totalPoints": 23,
       "lastUpdate": "2026-12-08T10:35:50.308Z",
       "eligibility": {
         "usedClasses": [

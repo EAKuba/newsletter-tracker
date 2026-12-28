@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:35:49.307Z",
+  "updatedAt": "2026-12-28T00:35:34.853Z",
   "currentSeason": "Season 4",
   "classes": [
     "Sentinel",
@@ -91,6 +91,44 @@
       }
     },
     {
+      "handle": "NoikaSims",
+      "seasons": {
+        "Season 1": {
+          "class": "Scout",
+          "points": 9,
+          "badges": []
+        },
+        "Season 2": {
+          "class": "Archivist",
+          "points": 9,
+          "badges": []
+        },
+        "Season 3": {
+          "class": "Sentinel",
+          "points": 9,
+          "badges": []
+        },
+        "Season 4": {
+          "class": "Cipher",
+          "points": 4,
+          "badges": []
+        }
+      },
+      "totalPoints": 31,
+      "lastUpdate": "2026-12-27T22:39:08.118Z",
+      "eligibility": {
+        "usedClasses": [
+          "Scout",
+          "Archivist",
+          "Sentinel",
+          "Cipher"
+        ],
+        "availableClasses": [],
+        "needsReregistration": false,
+        "invalidRegistrations": {}
+      }
+    },
+    {
       "handle": "ElhaSims",
       "seasons": {
         "Season 1": {
@@ -160,44 +198,6 @@
           "Cipher",
           "Archivist",
           "Sentinel"
-        ],
-        "availableClasses": [],
-        "needsReregistration": false,
-        "invalidRegistrations": {}
-      }
-    },
-    {
-      "handle": "NoikaSims",
-      "seasons": {
-        "Season 1": {
-          "class": "Scout",
-          "points": 9,
-          "badges": []
-        },
-        "Season 2": {
-          "class": "Archivist",
-          "points": 9,
-          "badges": []
-        },
-        "Season 3": {
-          "class": "Sentinel",
-          "points": 9,
-          "badges": []
-        },
-        "Season 4": {
-          "class": "Cipher",
-          "points": 3,
-          "badges": []
-        }
-      },
-      "totalPoints": 30,
-      "lastUpdate": "2026-11-27T06:08:09.784Z",
-      "eligibility": {
-        "usedClasses": [
-          "Scout",
-          "Archivist",
-          "Sentinel",
-          "Cipher"
         ],
         "availableClasses": [],
         "needsReregistration": false,

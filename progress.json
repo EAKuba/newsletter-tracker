@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:35:40.053Z",
+  "updatedAt": "2026-12-30T12:35:36.468Z",
   "currentSeason": "Season 4",
   "classes": [
     "Sentinel",
@@ -14,6 +14,82 @@
     "Season 4"
   ],
   "players": [
+    {
+      "handle": "ElhaSims",
+      "seasons": {
+        "Season 1": {
+          "class": "Archivist",
+          "points": 9,
+          "badges": []
+        },
+        "Season 2": {
+          "class": "Scout",
+          "points": 9,
+          "badges": []
+        },
+        "Season 3": {
+          "class": "Cipher",
+          "points": 9,
+          "badges": []
+        },
+        "Season 4": {
+          "class": "Sentinel",
+          "points": 6,
+          "badges": []
+        }
+      },
+      "totalPoints": 33,
+      "lastUpdate": "2026-12-29T16:15:17.784Z",
+      "eligibility": {
+        "usedClasses": [
+          "Archivist",
+          "Cipher",
+          "Scout",
+          "Sentinel"
+        ],
+        "availableClasses": [],
+        "needsReregistration": false,
+        "invalidRegistrations": {}
+      }
+    },
+    {
+      "handle": "NoikaSims",
+      "seasons": {
+        "Season 1": {
+          "class": "Scout",
+          "points": 9,
+          "badges": []
+        },
+        "Season 2": {
+          "class": "Archivist",
+          "points": 9,
+          "badges": []
+        },
+        "Season 3": {
+          "class": "Sentinel",
+          "points": 9,
+          "badges": []
+        },
+        "Season 4": {
+          "class": "Cipher",
+          "points": 6,
+          "badges": []
+        }
+      },
+      "totalPoints": 33,
+      "lastUpdate": "2026-12-27T22:39:08.118Z",
+      "eligibility": {
+        "usedClasses": [
+          "Scout",
+          "Archivist",
+          "Sentinel",
+          "Cipher"
+        ],
+        "availableClasses": [],
+        "needsReregistration": false,
+        "invalidRegistrations": {}
+      }
+    },
     {
       "handle": "rosemow",
       "seasons": {
@@ -84,82 +160,6 @@
           "Cipher",
           "Scout",
           "Archivist"
-        ],
-        "availableClasses": [],
-        "needsReregistration": false,
-        "invalidRegistrations": {}
-      }
-    },
-    {
-      "handle": "ElhaSims",
-      "seasons": {
-        "Season 1": {
-          "class": "Archivist",
-          "points": 9,
-          "badges": []
-        },
-        "Season 2": {
-          "class": "Scout",
-          "points": 9,
-          "badges": []
-        },
-        "Season 3": {
-          "class": "Cipher",
-          "points": 9,
-          "badges": []
-        },
-        "Season 4": {
-          "class": "Sentinel",
-          "points": 4,
-          "badges": []
-        }
-      },
-      "totalPoints": 31,
-      "lastUpdate": "2026-12-29T16:15:17.784Z",
-      "eligibility": {
-        "usedClasses": [
-          "Archivist",
-          "Cipher",
-          "Scout",
-          "Sentinel"
-        ],
-        "availableClasses": [],
-        "needsReregistration": false,
-        "invalidRegistrations": {}
-      }
-    },
-    {
-      "handle": "NoikaSims",
-      "seasons": {
-        "Season 1": {
-          "class": "Scout",
-          "points": 9,
-          "badges": []
-        },
-        "Season 2": {
-          "class": "Archivist",
-          "points": 9,
-          "badges": []
-        },
-        "Season 3": {
-          "class": "Sentinel",
-          "points": 9,
-          "badges": []
-        },
-        "Season 4": {
-          "class": "Cipher",
-          "points": 4,
-          "badges": []
-        }
-      },
-      "totalPoints": 31,
-      "lastUpdate": "2026-12-27T22:39:08.118Z",
-      "eligibility": {
-        "usedClasses": [
-          "Scout",
-          "Archivist",
-          "Sentinel",
-          "Cipher"
         ],
         "availableClasses": [],
         "needsReregistration": false,

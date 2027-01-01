@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:35:41.672Z",
+  "updatedAt": "2027-01-01T06:35:37.652Z",
   "currentSeason": "Season 4",
   "classes": [
     "Sentinel",
@@ -224,12 +224,12 @@
         },
         "Season 4": {
           "class": "Sentinel",
-          "points": 4,
+          "points": 5,
           "badges": []
         }
       },
-      "totalPoints": 23,
-      "lastUpdate": "2026-12-08T10:35:50.308Z",
+      "totalPoints": 24,
+      "lastUpdate": "2027-01-01T01:30:29.897Z",
       "eligibility": {
         "usedClasses": [
           "Scout",
